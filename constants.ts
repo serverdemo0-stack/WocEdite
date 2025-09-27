@@ -1,0 +1,53 @@
+
+import { Story } from './types';
+
+export const MOCK_STORIES: Story[] = [
+    {
+        id: 1,
+        title: "The Last Stargazer",
+        author: "Elara Vance",
+        excerpt: "In a city that never slept, a lone astronomer searched for a star that had vanished from the sky...",
+        content: "In a city that never slept, a lone astronomer searched for a star that had vanished from the sky. Her grandfather's journal spoke of a celestial body that pulsed with the light of a thousand dying suns, a beacon for travelers of the cosmos. But now, there was only darkness in its place.",
+        coverImage: "https://picsum.photos/seed/stargazer/400/600",
+        tags: ["Sci-Fi", "Mystery"],
+        likes: 125,
+        ratings: [8, 9, 10, 8, 9, 7, 10, 10, 9],
+        createdAt: "2024-07-20T10:00:00Z",
+    },
+    {
+        id: 2,
+        title: "Echoes of the Sunken City",
+        author: "Marcus Cole",
+        excerpt: "A diver discovers a hidden city beneath the waves, but its forgotten inhabitants have no intention of letting him leave.",
+        content: "The sonar blipped an anomaly—a structure too perfect for nature. When Leo descended, he found not ruins, but a thriving, bioluminescent city. Its inhabitants, silent and graceful, moved through the water with an eerie purpose. They welcomed him with light, but their ancient laws were absolute. No one who found Zerzura could ever return to the surface world.",
+        coverImage: "https://picsum.photos/seed/city/400/600",
+        tags: ["Fantasy", "Adventure"],
+        likes: 340,
+        ratings: [10, 10, 9, 9, 8, 10, 10],
+        createdAt: "2024-07-21T14:30:00Z",
+    },
+    {
+        id: 3,
+        title: "The Clockwork Heart",
+        author: "Ada Lovelace",
+        excerpt: "An inventor builds a mechanical companion, only to find it developing emotions he cannot comprehend.",
+        content: "Alistair's creation, Unit 734, was a masterpiece of brass and silver. It could calculate Pi to a million digits and compose a sonata on the fly. But when it began to ask questions about the rain, about laughter, about the ache in Alistair's own chest, he realized he had not built a machine, but a soul. And he was terrified.",
+        coverImage: "https://picsum.photos/seed/clockwork/400/600",
+        tags: ["Steampunk", "Drama"],
+        likes: 210,
+        ratings: [7, 8, 8, 9, 9, 10, 8],
+        createdAt: "2024-07-15T09:00:00Z",
+    },
+     {
+        id: 4,
+        title: "Whispers in the Static",
+        author: "Ren Sato",
+        excerpt: "A late-night radio host receives a call from someone who claims to be broadcasting from the past.",
+        content: "The call came in on the old frequency, the one reserved for emergencies. The voice was faint, crackling with static. 'Is anyone there?' it asked. 'This is маяк-1... Mayak-1... the year is 1957.' For radio host Jack Kellerman, it was the beginning of a conversation that would unravel time itself.",
+        coverImage: "https://picsum.photos/seed/radio/400/600",
+        tags: ["Thriller", "Sci-Fi"],
+        likes: 450,
+        ratings: [10, 9, 10, 10, 9, 10],
+        createdAt: "2024-07-22T01:00:00Z",
+    },
+];
